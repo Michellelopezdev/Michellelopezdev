@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Michelle Lopez 👋
 
-<!--
-**Michellelopezdev/Michellelopezdev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Software Developer | Full-Stack Web Development
 
-Here are some ideas to get you started:
+I'm a software developer focused on building functional, responsive, and user-centered web applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I work on developing web solutions, implementing backend functionality, integrating databases, and creating intuitive user interfaces.
+
+I enjoy solving real-world problems through technology and continuously improving my development skills.
+
+### 🛠️ Technologies & Tools
+
+- **Languages:** Python, JavaScript
+- **Backend:** Flask
+- **Frontend:** HTML5, CSS3
+- **Databases:** SQL, SQLAlchemy
+- **Tools:** Git, GitHub
+
+### 🚀 Featured Projects
+
+- **Commercializadora SEUL** — A business e-commerce platform project focused on catalog management, shopping cart, user authentication, and order workflows. Selected details will be showcased without exposing private business code or data.
+- **More projects coming soon** — I'm preparing additional projects that demonstrate practical development skills.
+
+### 🎯 Current Focus
+
+- Full-Stack Web Development
+- Backend Development
+- Database Integration
+- Building scalable web applications
+
+### 📫 Connect with me
+
+- GitHub: [@Michellelopezdev](https://github.com/Michellelopezdev)
